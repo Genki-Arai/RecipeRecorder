@@ -41,3 +41,7 @@ example
 # generated native folders
 /ios
 /android
+
+# ローカルのみで管理するファイル
+/screenshots/
+/機能概要.md
